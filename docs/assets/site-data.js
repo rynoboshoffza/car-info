@@ -8,7 +8,7 @@ window.SITE = {
 
   /* >>> PASTE YOUR WHATSAPP GROUP INVITE LINK BETWEEN THE QUOTES (e.g. "https://chat.whatsapp.com/XXXXXXXX").
      It shows once, as the "Join WhatsApp group" button in the header. Empty = button hidden. */
-  whatsappUrl: "https://chat.whatsapp.com/GIdZQZGjHSlC2tlheNOUVE",
+  whatsappUrl: "",
 
   tabs: [
     { href: "index.html", id: "overview", title: "Overview" },
