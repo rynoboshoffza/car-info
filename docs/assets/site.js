@@ -27,6 +27,11 @@
     '<p>Unofficial and not affiliated with Chery.</p>' +
     '</div></footer>');
 
+  document.querySelectorAll("a[href]").forEach(function (link) {
+    link.setAttribute("target", "_blank");
+    link.setAttribute("rel", "noopener");
+  });
+
   var active = document.querySelector('.tabs a[aria-current]');
   if (active && active.scrollIntoView) { try { active.scrollIntoView({ inline: "center", block: "nearest" }); } catch (e) {} }
 })();
