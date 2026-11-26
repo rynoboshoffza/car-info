@@ -11,7 +11,7 @@
   }
 
   var h = '<header class="site-header"><div class="wrap bar">' +
-    '<a class="brand" href="index.html"><i></i>' + S.name + '</a>' +
+    '<a class="brand" href="index.html"><img class="brand-image" src="images/chery-q.jpg" alt="" width="216" height="144">' + S.name + '</a>' +
     '<div class="right">' +
     (S.whatsappUrl ? '<a class="join" href="' + S.whatsappUrl + '" target="_blank" rel="noopener">Join WhatsApp group</a>' : "") +
     '</div></div>' +
@@ -23,8 +23,8 @@
 
   b.insertAdjacentHTML("beforeend",
     '<footer class="site-footer"><div class="wrap">' +
-    '<p>Last message processed: <strong>' + fmt(S.lastMessage) + '</strong></p>' +
-    '<p>Unofficial and not affiliated with Chery. Compiled from a private owners\' WhatsApp group: owner reports and opinion, not verified fact. Dealers, staff and members are not named. Confirm with your dealer or a qualified professional, especially for electrical work.</p>' +
+    '<p>Last updated: 2026-11-26 23:38:58' + '</strong></p>' +
+    '<p>Unofficial and not affiliated with Chery.</p>' +
     '</div></footer>');
 
   var active = document.querySelector('.tabs a[aria-current]');

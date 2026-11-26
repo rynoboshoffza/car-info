@@ -1,5 +1,4 @@
-# Deploy to GitHub Pages (about 10 minutes)
-
+# Deploy to GitHub Pages
 The site is the `docs/` folder. Everything else in this folder (chat exports, `PRIVATE-dealer-key.md`) is git-ignored and never published.
 
 ## One-time setup

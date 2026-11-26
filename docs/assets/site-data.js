@@ -1,7 +1,7 @@
 /* Single source of truth for the footer timestamp, tabs and WhatsApp link.
    Edit this file whenever a new chat export is processed (see UPDATING.md). */
 window.SITE = {
-  name: "Chery Q Owner Notes",
+  name: "Chery Q Notes",
 
   /* Timestamp of the LAST MESSAGE processed from the chat export (local time, as shown in the export). Shown in the footer only. */
   lastMessage: "2026-11-20T18:04",
@@ -12,13 +12,8 @@ window.SITE = {
 
   tabs: [
     { href: "index.html", id: "overview", title: "Overview" },
-    { href: "dealer-truths.html", id: "dealer-truths", title: "Dealer truths" },
-    { href: "charging.html", id: "charging", title: "Charging" },
-    { href: "providers.html", id: "providers", title: "Providers" },
-    { href: "conflicts.html", id: "conflicts", title: "Conflicting info" },
-    { href: "stock-shipping.html", id: "stock-shipping", title: "Stock & shipping" },
-    { href: "tyres-wheels.html", id: "tyres-wheels", title: "Tyres & wheels" },
-    { href: "tips.html", id: "tips", title: "Tips" },
-    { href: "known-issues.html", id: "known-issues", title: "Issues & questions" }
+    /* { href: "charging.html", id: "charging", title: "Charging" }, */
+    { href: "apps.html", id: "apps", title: "Apps" },
+    { href: "tips.html", id: "tips", title: "Tips" }
   ]
 };
