@@ -1,7 +1,7 @@
 /* Single source of truth for the footer timestamp, tabs and WhatsApp link.
    Edit this file whenever a new chat export is processed (see UPDATING.md). */
 window.SITE = {
-  name: "Chery Q Notes",
+  name: "Chery Q Notes - South Africa",
 
   /* Timestamp of the LAST MESSAGE processed from the chat export (local time, as shown in the export). Shown in the footer only. */
   lastMessage: "2026-11-20T18:04",
